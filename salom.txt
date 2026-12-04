@@ -1,2 +1,3 @@
 Salom, GitHub!
 Bu qatorni nyxeldev fork orqali qo'shdi.
+Base repodan yangi qator
